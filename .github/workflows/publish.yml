@@ -12,7 +12,7 @@ jobs:
     with:
       user_group: sea
       odr_bucket: s3://nz-bathymetry/
-      basemaps_import: true
+      basemaps_import: false
     secrets: inherit
 
   ci-ok:
