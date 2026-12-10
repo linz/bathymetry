@@ -1,0 +1,24 @@
+name: Publish
+on:
+  push:
+    branches-ignore:
+      - gh-readonly-queue/**
+  merge_group:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: linz/topo-workflows/.github/workflows/publish.yml@78433449a2704a63327ed8c9c00e04810e7c57b4
+    with:
+      user_group: sea
+      odr_bucket: s3://nz-bathymetry/
+      basemaps_import: true
+    secrets: inherit
+
+  ci-ok:
+    if: always()
+    needs: [publish]
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1

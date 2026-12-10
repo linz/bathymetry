@@ -1,0 +1,19 @@
+{
+  "name": "@linzjs/bathymetry",
+  "version": "1.0.0",
+  "private": "true",
+  "license": "MIT",
+  "repository": "git@github.com:linz/bathymetry.git",
+  "type": "module",
+  "scripts": {
+    "lint": "npm run lint:fmt",
+    "lint:fmt": "oxfmt --check .",
+    "format": "oxfmt --write ."
+  },
+  "devDependencies": {
+    "@linzjs/style": "^6.1.1"
+  },
+  "engines": {
+    "node": "^24.12.0"
+  }
+}
