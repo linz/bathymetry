@@ -2,7 +2,6 @@
 
 ## TODO: complete content and check links.
 
-[![AWS Badge](https://img.shields.io/badge/Open_in_Registry_of_Open_Data_on_AWS-%23FF9900.svg?style=flat&label=New%20Zealand%20Bathymetry&labelColor=%23232F3E)](https://registry.opendata.aws/nz-bathymetry/)
 [![STAC Browser Badge](https://img.shields.io/badge/Open_in_STAC_Browser-%2309B3AD?style=flat&label=New%20Zealand%20Bathymetry&labelColor=%23144E63)](https://radiantearth.github.io/stac-browser/#/external/nz-bathymetry.s3-ap-southeast-2.amazonaws.com/catalog.json?.language=en)
 [![STAC Map Badge](https://img.shields.io/badge/Open_in_STAC_Map-CF4129?style=flat&label=New%20Zealand%20Bathymetry&labelColor=18181B)](https://developmentseed.org/stac-map/?href=https://nz-bathymetry.s3.ap-southeast-2.amazonaws.com/catalog.json)
 
@@ -26,7 +25,7 @@ Browse the archive with [STAC Browser](https://radiantearth.github.io/stac-brows
 
 ## Data Access
 
-Toitū Te Whenua Land Information New Zealand owns and maintains a public bucket which is sponsored and shared via the [Registry of Open Data on AWS](https://registry.opendata.aws/nz-bathymetry/) `s3://nz-bathymetry` in `ap-southeast-2`.
+Toitū Te Whenua Land Information New Zealand owns and maintains a public bucket `s3://nz-bathymetry` in `ap-southeast-2`.
 
 Using the [AWS CLI](https://aws.amazon.com/cli/) anyone can access all of the bathymetry data specified in this repository.
 
