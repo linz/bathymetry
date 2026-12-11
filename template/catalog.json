@@ -1,0 +1,10 @@
+{
+  "stac_version": "1.0.0",
+  "type": "Catalog",
+  "id": "nz-bathymetry",
+  "description": "Toitū Te Whenua Land Information New Zealand makes New Zealand's bathymetry data freely available to use under an open licence. This public S3 bucket has been made available to enable bulk access and cloud-based data processing.",
+  "links": [
+    { "rel": "self", "href": "https://nz-bathymetry.s3.ap-southeast-2.amazonaws.com/catalog.json" },
+    { "rel": "root", "href": "./catalog.json" }
+  ]
+}
