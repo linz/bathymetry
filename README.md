@@ -25,7 +25,7 @@ Browse the archive with [STAC Browser](https://radiantearth.github.io/stac-brows
 
 ## Data Access
 
-Toitū Te Whenua Land Information New Zealand owns and maintains a public bucket `s3://nz-bathymetry` in `ap-southeast-2`.
+Toitū Te Whenua Land Information New Zealand owns and maintains a public bucket `s3://nz-bathymetry` in `ap-southeast-2`, sponsored by the [AWS Open Data Sponsorship Program](https://aws.amazon.com/opendata/open-data-sponsorship-program/).
 
 Using the [AWS CLI](https://aws.amazon.com/cli/) anyone can access all of the bathymetry data specified in this repository.
 

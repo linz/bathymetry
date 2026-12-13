@@ -14,7 +14,7 @@ See [publish-odr](https://github.com/linz/topo-workflows/blob/master/workflows/r
 
 ### Step 2: Review and Approve
 
-- Review and approve the STAC metadata and basemaps config preview link.
+- Review and approve the STAC metadata.
 - Review the target path in the parameters yaml file.
 
 Example parameters file:
@@ -26,7 +26,7 @@ target: 's3://path/to/target/'
 
 > [!Tip]
 > If the parameters are incorrect or additional parameters are required they can be updated/added here.
-> See the [copy workflow](https://github.com/linz/topo-workflows/tree/master/workflows/raster#copy) for additonal parameter options & default values.
+> See the [copy workflow](https://github.com/linz/topo-workflows/blob/master/templates/argo-tasks/copy.yml) for additional parameter options & default values.
 
 ### Step 3: Merge Pull Request
 
